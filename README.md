@@ -4,13 +4,13 @@ Working on [Advent of Code 2026](https://adventofcode.com/2026/)!
 
 All c++ this year
 
-![](https://img.shields.io/badge/stars%20⭐-4-yellow) ![](https://img.shields.io/badge/days%20completed-2-red)
+![](https://img.shields.io/badge/stars%20⭐-6-yellow) ![](https://img.shields.io/badge/days%20completed-3-red)
 
 | day | Problem              | Part one                 | Part two                 | Stars won                                            |
 |----:|:---------------------|:-------------------------|:-------------------------|:-----------------------------------------------------|
 |  01 | Dusty Shed           | [**one**](day01/one.cpp) | [**two**](day01/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  02 | Fulminating Farmland | [**one**](day02/one.cpp) | [**two**](day02/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
-|  03 |                      | [**one**](day03/one.cpp) | [**two**](day03/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
+|  03 | Foggy Forest         | [**one**](day03/one.cpp) | [**two**](day03/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  04 |                      | [**one**](day04/one.cpp) | [**two**](day04/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  05 |                      | [**one**](day05/one.cpp) | [**two**](day05/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  06 |                      | [**one**](day06/one.cpp) | [**two**](day06/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
