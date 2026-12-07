@@ -4,7 +4,7 @@ Working on [Advent of Code 2026](https://adventofcode.com/2026/)!
 
 All c++ this year
 
-![](https://img.shields.io/badge/stars%20⭐-10-yellow) ![](https://img.shields.io/badge/days%20completed-5-red)
+![](https://img.shields.io/badge/stars%20⭐-12-yellow) ![](https://img.shields.io/badge/days%20completed-6-red)
 
 | day | Problem              | Part one                 | Part two                 | Stars won                                            |
 |----:|:---------------------|:-------------------------|:-------------------------|:-----------------------------------------------------|
@@ -13,7 +13,7 @@ All c++ this year
 |  03 | Foggy Forest         | [**one**](day03/one.cpp) | [**two**](day03/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  04 | Perilous Pier        | [**one**](day04/one.cpp) | [**two**](day04/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  05 | Rhythmic Factory     | [**one**](day05/one.cpp) | [**two**](day05/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
-|  06 |                      | [**one**](day06/one.cpp) | [**two**](day06/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
+|  06 | Obscured Airfield    | [**one**](day06/one.cpp) | [**two**](day06/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  07 |                      | [**one**](day07/one.cpp) | [**two**](day07/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  08 |                      | [**one**](day08/one.cpp) | [**two**](day08/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
 |  09 |                      | [**one**](day09/one.cpp) | [**two**](day09/two.cpp) | ![](https://img.shields.io/badge/stars%20⭐-2-yellow) |
